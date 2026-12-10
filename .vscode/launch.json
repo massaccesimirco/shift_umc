@@ -11,6 +11,33 @@
         "--web-port=8080",
         "--dart-define-from-file=config/supabase.local.json"
       ]
+    },
+    {
+      "name": "ShiftUMC · iOS Simulator",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "C304E5C4-F22B-44DF-A3E0-5BAFAD1AE157",
+      "args": [
+        "--dart-define-from-file=config/supabase.local.json"
+      ]
+    },
+    {
+      "name": "ShiftUMC · macOS",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "macos",
+      "args": [
+        "--dart-define-from-file=config/supabase.local.json"
+      ]
+    },
+    {
+      "name": "ShiftUMC · Android",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "emulator-5554",
+      "args": [
+        "--dart-define-from-file=config/supabase.local.json"
+      ]
     }
   ]
 }

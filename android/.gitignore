@@ -12,3 +12,6 @@ GeneratedPluginRegistrant.java
 key.properties
 **/*.keystore
 **/*.jks
+
+# Escludo i report e gli artefatti generati dalla compilazione Android.
+/build/
